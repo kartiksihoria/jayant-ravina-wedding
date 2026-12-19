@@ -5,7 +5,7 @@
 <title>Jayant &amp; Ravina – Wedding Invitation</title>
 <meta name="claude:search" content="Animated wedding invitation for Jayant Sihoria and Ravina Parihar, 30 January 2027, Rajasthan. A wine velvet book opens to the couple's names, a pull-to-reveal save the date scroll with countdown, swipeable 3D carousels of festivities and photos, a grand reception card and a map. Blush, wine and gold with floating roses.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Playfair+Display:ital,wght@0,500;0,700;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Great+Vibes&family=Tiro+Devanagari+Hindi&display=swap">
 <style>
 :root{--wine:#6e1f2f;--gold:#c9a24b;--gold2:#e8cf8e;--ivory:#fff8ee;--blush:#f8e4de;--ink:#4a2a30;color-scheme:light;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -40,9 +40,9 @@ h2{font-size:28px;text-align:center;margin-bottom:6px}
 #load{position:absolute;z-index:5;text-align:center;font-size:12px;color:var(--wine);letter-spacing:.1em;transition:opacity .5s}
 #load i{display:block;width:34px;height:34px;margin:0 auto 10px;border:2px solid var(--gold2);border-top-color:var(--wine);border-radius:50%;animation:spin 1s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-#scene{perspective:1100px;position:relative;z-index:3;opacity:0;transition:opacity .8s,transform 2.2s cubic-bezier(.5,0,.2,1);transform-origin:62% 50%}
+#scene{perspective:1100px;position:relative;z-index:3;opacity:0;transition:opacity .8s,transform 2.2s cubic-bezier(.5,0,.2,1);transform-origin:50% 50%}
 #scene.rdy{opacity:1}
-#scene.zoom{transform:scale(6)}
+#scene.zoom{transform:scale(2.3)}
 #flt{animation:bob 4s ease-in-out infinite alternate}
 @keyframes bob{to{transform:translateY(-10px)}}
 #book{width:min(62vw,250px);aspect-ratio:3/4.3;position:relative;transform-style:preserve-3d;transform:rotateY(-16deg) rotateX(5deg);transition:transform 1.6s}
@@ -115,6 +115,31 @@ h2{font-size:28px;text-align:center;margin-bottom:6px}
 .ph img{width:100%;height:312px;object-fit:contain;display:block;border-radius:10px;background:#fff}
 .ph p{font:italic 400 15px "Playfair Display",serif;color:var(--wine);margin-top:10px}
 .dots{margin-top:6px}.dots i{display:inline-block;width:8px;height:8px;border-radius:50%;margin:0 4px;border:1px solid var(--gold)}.dots i.on{background:var(--gold)}
+#tabs{position:relative;display:flex;gap:8px;overflow-x:auto;padding:18px 2px 12px;scrollbar-width:none;margin:0 -8px}
+#tabs::-webkit-scrollbar{display:none}
+#tabs button{flex:0 0 auto;border:1.5px solid #c9a24b88;background:transparent;color:var(--wine);border-radius:30px;padding:8px 16px;font:400 12.5px Montserrat,sans-serif;cursor:pointer;min-height:38px;transition:background .3s,color .3s}
+#tabs button.on{background:var(--wine);color:var(--gold2);border-color:var(--wine)}
+#fp{background:#fffdf9;border-radius:24px;padding:36px 18px 30px;min-height:430px;box-shadow:0 10px 30px #6e1f2f1f;touch-action:pan-y;display:flex;flex-direction:column;align-items:center}
+.fi{width:50px;height:50px;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;animation:bounce 3s infinite}
+.ft{font:400 60px/1.1 "Great Vibes","Snell Roundhand",cursive;margin:10px 0 0}
+.fh{font-size:13px;color:#a98a90;margin-top:2px}
+.fv{width:22px;height:8px;margin:14px 0 18px;border-bottom:2px solid #c9a24b99;border-radius:0 0 22px 22px}
+.fdt{font:400 21px/1.35 "Playfair Display",serif;color:#6e4a50;max-width:270px}
+.fpl{font:400 22px/1.3 "Playfair Display",serif;color:#7d5a60;margin-top:16px}
+.fad{font:400 14px/1.5 "Playfair Display",serif;margin-top:6px;max-width:260px}
+.fdc{display:flex;align-items:center;gap:8px;margin-top:18px;font-size:12.5px;color:#6e4a50}
+.fdc i{width:14px;height:14px;border-radius:50%;border:1px solid #0003}
+.fc2{margin-top:16px;font-size:12px;color:var(--wine);text-decoration:underline;text-underline-offset:3px}
+#p1{height:100svh;min-height:0;padding:74px 16px 16px;overflow:hidden}
+#p1 .med{width:clamp(54px,9.5svh,82px)}
+#p1 .sm{font-size:clamp(10.5px,1.65svh,13px);line-height:1.45;margin:clamp(4px,1svh,10px) 0}
+#p1 h1{font-size:min(10.5vw,5.6svh,46px);white-space:nowrap;line-height:1.1}
+#p1 .amp{font-size:clamp(22px,3.8svh,32px);margin:0}
+#p1 .inv{font-size:clamp(10.5px,1.65svh,13px);line-height:1.45;max-width:280px;margin-top:clamp(6px,1.4svh,14px)}
+#p1 .arr{width:16px;height:16px;margin-top:clamp(6px,1.6svh,14px)}
+@media(max-height:600px){#p1{padding-top:62px}#p1 .med{width:48px}}
+.fh,.hn{font-family:"Tiro Devanagari Hindi","Noto Serif Devanagari","Noto Sans Devanagari","Kohinoor Devanagari","Mangal",serif;line-height:1.8;letter-spacing:0;font-weight:400}
+.fh{font-size:16px;margin-top:4px;color:#8a6a72}
 /* reception */
 #rc{position:relative;background:radial-gradient(circle at 50% 30%,#8a2b3d,#5a1423);border-radius:24px;padding:48px 24px;color:var(--gold2);overflow:hidden;box-shadow:0 14px 34px #6e1f2f55;border:2px solid var(--gold)}
 #rc h2{color:var(--gold2)}
@@ -141,7 +166,7 @@ footer{padding:60px 24px 70px;position:relative;z-index:2;text-align:center}
 <div id="intro">
   <div id="load"><i></i>Preparing your invitation…</div>
   <div id="scene"><div id="flt"><div id="book">
-    <div class="pgv"><div class="pf" style="font-size:15px;color:var(--wine)">॥ श्री गणेशाय नमः ॥</div><div style="letter-spacing:.5em;margin-top:6px">❖ ❖ ❖</div></div>
+    <div class="pgv"><div class="hn" style="font-size:16px;color:var(--wine)">॥ श्री गणेशाय नमः ॥</div><div style="letter-spacing:.5em;margin-top:6px">❖ ❖ ❖</div></div>
     <div id="cov"><div class="fc"><span class="gan"></span><small>JAYANT &amp; RAVINA</small></div><div class="bk"></div></div>
   </div></div></div>
   <div id="tap">Tap the book to open</div>
@@ -176,8 +201,8 @@ footer{padding:60px 24px 70px;position:relative;z-index:2;text-align:center}
 </section>
 
 <section class="sec" id="fest">
-  <h2 class="bi">Wedding festivities</h2><p class="bi">Swipe to see each function</p>
-  <div class="cv" id="c1"></div><div class="dots" id="d1"></div>
+  <h2 class="bi">Wedding festivities</h2><p class="bi">Choose a function</p>
+  <div id="tabs" role="tablist"></div><div id="fp"></div>
 </section>
 
 <section class="sec" id="story">
@@ -265,15 +290,34 @@ function carousel(el,dotsEl,items,html,nDots){
  el.addEventListener('pointerup',e=>{if(x0===null)return;const dx=e.clientX-x0;x0=null;if(dx<-35)go(1);else if(dx>35)go(-1)});
  el.addEventListener('click',e=>{const c=e.target.closest('.cd');if(c&&Math.abs(+c.dataset.i-idx)){const i=+c.dataset.i;let d=((i-idx)%n+n)%n;if(d>n/2)d-=n;go(d>0?1:-1)}});
  lay()}
-const EV=[
-['🪔','#f3e1bf','Maan-Teeka','मान-टीका','Thu 28 Jan · 11:15 AM','Groom’s residence, Mayur Vihar, Bikaner','Traditional Indian attire','#d9c7a0'],
-['🌾','#f6e7a8','Bhat Ceremony','भात','Thu 28 Jan · 1:15 PM','Groom’s residence, Mayur Vihar, Bikaner','Traditional Indian attire','#e5b93c'],
-['🌼','#fbe28a','Baan Ceremony','बान','Thu 28 Jan · 5:15 PM','Groom’s residence, Mayur Vihar, Bikaner','Traditional Indian attire','#e5b93c'],
-['🤲','#d9e6a8','Haldi & Mehendi','हल्दी और मेहंदी','Fri 29 Jan · 11:15 AM','Hotel Holiday Resort, Bikaner','Traditional Indian attire','#8daa4f'],
-['💃','#f0c3e0','Mahila Sangeet','महिला संगीत','Fri 29 Jan · 5:15 PM','Hotel Holiday Resort, Bikaner','Indo-Western / traditional','#b66aa8'],
-['🔥','#f5c0b0','Baraat & Pheras','बारात और फेरे','Sat 30 Jan · Baraat 5:15 PM, pheras at midnight','Bikaner to Napasar, by bus','Festive Indian wedding attire','#9e1b2e'],
-['✨','#f1dba0','Wedding Reception','प्रीतिभोज','Sun 31 Jan · 7:15 PM onwards','Hotel Holiday Resort, Bikaner','Formal / traditional Indian','#c9a24b']];
-carousel($('#c1'),$('#d1'),EV,e=>`<div class="fx" style="background:linear-gradient(160deg,${e[1]},#fff3ee)"><span style="left:-10px;top:10px">${e[0]}</span><span style="right:-20px;top:90px;font-size:120px">${e[0]}</span></div><div class="in"><div class="ic">${e[0]}</div><h3>${e[2]}</h3><div class="hi">${e[3]}</div><p><b style="font-weight:500">${e[4]}</b><br>${e[5]}</p><div class="dc"><i style="background:${e[7]}"></i>${e[6]}</div></div>`,7);
+const IC={
+d:'<path d="M8 30h32c0 8-7 12-16 12S8 38 8 30z"/><path d="M24 12c4 5 4 9 0 12-4-3-4-7 0-12z"/>',
+b:'<path d="M8 24h32c0 10-7 16-16 16S8 34 8 24z"/><path d="M14 24c0-6 5-8 10-8s10 2 10 8"/>',
+f:[0,72,144,216,288].map(a=>'<path transform="rotate('+a+' 24 24)" d="M24 24c-6-6-6-12 0-16 6 4 6 10 0 16z"/>').join('')+'<circle cx="24" cy="24" r="2"/>',
+l:'<path d="M10 38C10 18 24 8 40 8c0 16-10 30-30 30z"/><path d="M10 38L28 20"/>',
+m:'<path d="M18 34V12l20-4v22"/><circle cx="13" cy="34" r="5"/><circle cx="33" cy="30" r="5"/>',
+fl:'<path d="M24 6c8 8 12 14 12 22a12 12 0 01-24 0c0-6 4-10 6-14 2 4 4 5 6 4 0-4-2-7 0-12z"/>',
+s:'<path d="M24 6l4 14 14 4-14 4-4 14-4-14-14-4 14-4z"/>'};
+const GR='Groom’s Residence',GA='B-5, Pitr Sadan, Mayur Vihar Colony, Bikaner',HR='Hotel Holiday Resort',HA='Opposite Jindutta Hospital, Jaipur Road, Bikaner',TA='Traditional Indian attire';
+const FN=[
+{t:'Maan-Teeka',n:'Maan-Teeka',h:'मान-टीका',i:IC.d,a:'#c9a24b',d:'Thursday, 28 January 2027',tm:'11:15 AM',p:GR,ad:GA,dc:TA+' · Beige',c:'#d9c7a0',s:'20270128T111500',e:'20270128T130000'},
+{t:'Bhat',n:'Bhat',h:'भात',i:IC.b,a:'#d9a521',d:'Thursday, 28 January 2027',tm:'1:15 PM',p:GR,ad:GA,dc:TA+' · Yellow',c:'#e5b93c',s:'20270128T131500',e:'20270128T150000'},
+{t:'Baan',n:'Baan',h:'बान',i:IC.f,a:'#d9a521',d:'Thursday, 28 January 2027',tm:'5:15 PM',p:GR,ad:GA,dc:TA+' · Yellow',c:'#e5b93c',s:'20270128T171500',e:'20270128T190000'},
+{t:'Haldi & Mehendi',n:'Haldi & Mehendi',h:'हल्दी और मेहंदी',i:IC.l,a:'#7ea04a',d:'Friday, 29 January 2027',tm:'11:15 AM',p:HR,ad:HA,dc:TA+' · Yellow and green',c:'#8daa4f',s:'20270129T111500',e:'20270129T150000'},
+{t:'Sangeet',n:'Mahila Sangeet',h:'महिला संगीत',i:IC.m,a:'#d4789f',d:'Friday, 29 January 2027',tm:'5:15 PM',p:HR,ad:HA,dc:'Indo-Western / traditional · Purple and pink',c:'#b66aa8',s:'20270129T171500',e:'20270129T210000'},
+{t:'Baraat & Pheras',n:'Baraat & Pheras',h:'बारात और फेरे',i:IC.fl,a:'#b3263f',d:'Saturday, 30 January 2027',tm:'Baraat 5:15 PM',p:'Napasar, Rajasthan',ad:'Baraat leaves from the Groom’s Residence, Mayur Vihar, Bikaner, by bus. Pheras at midnight. Venue address to be confirmed.',dc:'Festive Indian attire · Red and gold',c:'#9e1b2e',s:'20270130T171500',e:'20270131T020000'},
+{t:'Reception',n:'Wedding Reception',h:'प्रीतिभोज',i:IC.s,a:'#c9a24b',d:'Sunday, 31 January 2027',tm:'7:15 PM onwards',p:HR,ad:HA,dc:'Formal / traditional · Elegant gold',c:'#c9a24b',s:'20270131T191500',e:'20270131T225000'}];
+const tabs=$('#tabs'),fp=$('#fp');let cur=0;
+tabs.innerHTML=FN.map((f,i)=>'<button role="tab" data-i="'+i+'">'+f.t.replace('&','&amp;')+'</button>').join('');
+function show(i,dir){cur=(i+FN.length)%FN.length;const f=FN[cur];
+ fp.innerHTML='<svg class="fi" viewBox="0 0 48 48" fill="none" stroke="'+f.a+'">'+f.i+'</svg><div class="ft" style="color:'+f.a+'">'+f.n.replace('&','&amp;')+'</div><div class="fh">'+f.h+'</div><div class="fv"></div><div class="fdt">'+f.d+' · '+f.tm+'</div><div class="fpl">'+f.p+'</div><div class="fad" style="color:'+f.a+'">'+f.ad+'</div><div class="fdc"><i style="background:'+f.c+'"></i>'+f.dc+'</div><a class="fc2" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(f.n.replace('&','and')+' – Jayant & Ravina')+'&dates='+f.s+'/'+f.e+'&ctz=Asia/Kolkata&location='+encodeURIComponent(f.p)+'">Add to calendar</a>';
+ fp.animate([{opacity:0,transform:'translateX('+(dir||0)*26+'px)'},{opacity:1,transform:'none'}],{duration:380,easing:'ease-out'});
+ [...tabs.children].forEach((b,k)=>{b.classList.toggle('on',k===cur);b.setAttribute('aria-selected',k===cur)});
+ const b=tabs.children[cur];tabs.scrollTo({left:b.offsetLeft-(tabs.clientWidth-b.offsetWidth)/2,behavior:'smooth'})}
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b){const i=+b.dataset.i;show(i,i>cur?1:-1)}});
+let fx=null;fp.addEventListener('pointerdown',e=>{fx=e.clientX});
+fp.addEventListener('pointerup',e=>{if(fx===null)return;const d=e.clientX-fx;fx=null;if(d<-40)show(cur+1,1);else if(d>40)show(cur-1,-1)});
+show(0,0);
 const PH=[[IMG.a,'Two hearts, one celebration'],[IMG.b,'Together, with our families’ blessings']];
 carousel($('#c2'),$('#d2'),[...PH,...PH],p=>`<div class="ph" style="height:100%"><img src="${p[0]}" alt="${p[1]}"><p>${p[1]}</p></div>`,2);
 // countdown
@@ -314,7 +358,7 @@ let started=false,introDone=false,au=null,playing=false,guard=false;
 addEventListener('scroll',()=>{if(guard)scrollTo(0,0)},{passive:true});
 if('scrollRestoration' in history)history.scrollRestoration='manual';scrollTo(0,0);document.documentElement.style.overflow='hidden';
 const imgP=s=>new Promise(r=>{const i=new Image();i.onload=i.onerror=r;i.src=s});
-const pre=[imgP(IMG.a),imgP(IMG.b),imgP(RW),imgP(RP),imgP(RB),imgP(RB2),document.fonts?document.fonts.ready:0,document.fonts?document.fonts.load('700 30px "Playfair Display"'):0,document.fonts?document.fonts.load('300 14px Montserrat'):0];
+const pre=[imgP(IMG.a),imgP(IMG.b),imgP(RW),imgP(RP),imgP(RB),imgP(RB2),document.fonts?document.fonts.ready:0,document.fonts?document.fonts.load('700 30px "Playfair Display"'):0,document.fonts?document.fonts.load('300 14px Montserrat'):0,document.fonts?document.fonts.load('16px "Tiro Devanagari Hindi"','श्री मान भात'):0];
 if(MUSIC.mp3){au=new Audio(MUSIC.mp3);au.loop=true;au.preload='auto';pre.push(new Promise(r=>{au.addEventListener('canplaythrough',r,{once:true});au.addEventListener('error',r,{once:true})}))}
 Promise.race([Promise.all(pre),new Promise(r=>setTimeout(r,8000))]).then(()=>{$('#load').style.opacity=0;$('#scene').classList.add('rdy');$('#tap').classList.add('rdy')});
 // open
